@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GreenBite Catering - Contact &amp; Booking</title>
+</head>
+<body>
+
+  <!-- Site header -->
+  <header>
+    <h1>GreenBite Catering</h1>
+    <p><strong>Fresh. Healthy. Delivered.</strong></p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About &amp; Services</a> |
+    <a href="contact.html">Contact &amp; Booking</a>
+  </nav>
+
+  <hr>
+
+  <main>
+
+    <!-- Contact information using address element -->
+    <section>
+      <h2>Contact Us</h2>
+      <p>We would love to hear from you! Reach us using the details below:</p>
+
+      <address>
+        <strong>GreenBite Catering</strong><br>
+        42 Green Leaf Avenue<br>
+        Springfield, ST 12345<br>
+        Phone: <a href="tel:+15551234567">(555) 123-4567</a><br>
+        Email: <a href="mailto:hello@greenbite.com">hello@greenbite.com</a>
+      </address>
+
+      <p>
+        Office hours: <strong>Monday – Friday, 8:00 AM – 6:00 PM</strong><br>
+        <small>We respond to all inquiries within 24 hours.</small>
+      </p>
+    </section>
+
+    <hr>
+
+    <!-- Booking form with all required input types -->
+    <section>
+      <h2>Book Your Catering</h2>
+      <p>Fill out the form below to request a quote or place an order.</p>
+
+      <form action="#" method="post">
+
+        <!-- Personal information fieldset -->
+        <fieldset>
+          <legend>Your Information</legend>
+
+          <p>
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" required placeholder="Jane Doe">
+          </p>
+
+          <p>
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required placeholder="jane@example.com">
+          </p>
+
+          <p>
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" required placeholder="(555) 987-6543">
+          </p>
+        </fieldset>
+
+        <br>
+
+        <!-- Order details fieldset -->
+        <fieldset>
+          <legend>Order Details</legend>
+
+          <p>
+            <label for="guests">Number of People:</label><br>
+            <input type="number" id="guests" name="guests" min="1" max="500" required>
+          </p>
+
+          <p>
+            <label for="eventdate">Event Date:</label><br>
+            <input type="date" id="eventdate" name="eventdate" required>
+          </p>
+
+          <p>
+            <label for="eventtime">Preferred Delivery Time:</label><br>
+            <input type="time" id="eventtime" name="eventtime" required>
+          </p>
+
+          <!-- Radio buttons for service type -->
+          <p>Service Type:</p>
+          <p>
+            <input type="radio" id="office" name="service" value="office" required>
+            <label for="office">Office Catering</label>
+          </p>
+          <p>
+            <input type="radio" id="school" name="service" value="school">
+            <label for="school">School Meals</label>
+          </p>
+          <p>
+            <input type="radio" id="event" name="service" value="event">
+            <label for="event">Event Catering</label>
+          </p>
+          <p>
+            <input type="radio" id="weekly" name="service" value="weekly">
+            <label for="weekly">Weekly Meal Plan</label>
+          </p>
+
+          <!-- Select dropdown for package -->
+          <p>
+            <label for="package">Select a Package:</label><br>
+            <select id="package" name="package" required>
+              <option value="">-- Choose a package --</option>
+              <option value="starter">Starter (10 meals — $89)</option>
+              <option value="standard">Standard (25 meals — $199)</option>
+              <option value="premium">Premium (50 meals — $349)</option>
+              <option value="enterprise">Enterprise (100+ meals)</option>
+              <option value="event">Event Special</option>
+            </select>
+          </p>
+
+          <!-- Checkboxes for dietary options -->
+          <p>Dietary Requirements (check all that apply):</p>
+          <p>
+            <input type="checkbox" id="vegetarian" name="diet" value="vegetarian">
+            <label for="vegetarian">Vegetarian</label>
+          </p>
+          <p>
+            <input type="checkbox" id="vegan" name="diet" value="vegan">
+            <label for="vegan">Vegan</label>
+          </p>
+          <p>
+            <input type="checkbox" id="glutenfree" name="diet" value="glutenfree">
+            <label for="glutenfree">Gluten-Free</label>
+          </p>
+          <p>
+            <input type="checkbox" id="nutfree" name="diet" value="nutfree">
+            <label for="nutfree">Nut-Free</label>
+          </p>
+
+          <!-- Textarea for additional notes -->
+          <p>
+            <label for="notes">Additional Notes or Special Requests:</label><br>
+            <textarea id="notes" name="notes" rows="5" cols="50" placeholder="Tell us about your event, allergies, or menu preferences..."></textarea>
+          </p>
+        </fieldset>
+
+        <br>
+
+        <!-- Submit and reset buttons -->
+        <p>
+          <input type="submit" value="Submit Booking Request">
+          <input type="reset" value="Clear Form">
+        </p>
+
+      </form>
+    </section>
+
+    <hr>
+
+    <!-- FAQ section using details and summary -->
+    <section>
+      <h2>Frequently Asked Questions</h2>
+
+      <details>
+        <summary>How far in advance should I book?</summary>
+        <p>
+          We recommend booking at least <strong>3 business days</strong> in advance.
+          For large events (100+ people), please book at least 2 weeks ahead.
+        </p>
+      </details>
+
+      <details>
+        <summary>Do you accommodate food allergies?</summary>
+        <p>
+          Yes! We take allergies seriously. Please list all allergies in the
+          <em>Additional Notes</em> field when booking, and our team will create a safe menu for you.
+        </p>
+      </details>
+
+      <details>
+        <summary>What areas do you deliver to?</summary>
+        <p>
+          We deliver within a 30-mile radius of Springfield. Delivery fees may apply
+          for locations outside the city center. Contact us for a custom quote.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I cancel or change my order?</summary>
+        <p>
+          Orders can be changed or cancelled up to <mark>48 hours</mark> before the delivery date
+          at no charge. Cancellations within 48 hours may incur a fee.
+        </p>
+      </details>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>&copy; 2026 GreenBite Catering. All rights reserved.</p>
+    <p>
+      Visit
+      <a href="https://www.choosemyplate.gov" target="_blank">ChooseMyPlate.gov</a>
+      for healthy eating guidelines.
+    </p>
+  </footer>
+
+</body>
+</html>
